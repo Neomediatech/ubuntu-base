@@ -135,3 +135,6 @@ lun 16 nov 2026, 14:05:42, CET --- ghcr.io/neomediatech/ubuntu-base:26.04 done (
 ven 20 nov 2026, 14:28:26, CET --- ghcr.io/neomediatech/ubuntu-base:rolling done (image build needed: true)
 ven 20 nov 2026, 14:28:39, CET --- ghcr.io/neomediatech/ubuntu-base:22.04 done (image build needed: true)
 ven 20 nov 2026, 14:28:40, CET --- ghcr.io/neomediatech/ubuntu-base:24.04 done (image build needed: true)
+gio 3 dic 2026, 05:09:21, CET --- ghcr.io/neomediatech/ubuntu-base:24.04 done (image build needed: true)
+gio 3 dic 2026, 05:09:30, CET --- ghcr.io/neomediatech/ubuntu-base:26.04 done (image build needed: true)
+gio 3 dic 2026, 05:09:33, CET --- ghcr.io/neomediatech/ubuntu-base:latest done (image build needed: true)
